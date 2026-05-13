@@ -16,7 +16,7 @@ if (!defined('ABSPATH')) exit;
 
 // ================== CONFIG ==================
 define('N8N_CHECK_URL', 'https://57234.vpsvinahost.vn/webhook/f874428a-dde1-4e00-8fba-61870384dc75');
-define('N8N_SWAP_URL',  'https://57234.vpsvinahost.vn/webhook/01b31404-8013-43e0-b0e7-b028773cfaf1');
+define('N8N_SWAP_URL',  'https://57234.vpsvinahost.vn/webhook/faceswap-submit');
 define('N8N_PHONE_URL', 'https://57234.vpsvinahost.vn/webhook/94d27113-3fc4-4ddd-830d-8116ecd3e5d9');
 
 define('N8N_SECRET',       'matkhau_bimat_2026_random_8f3k9x2m7pQvL9wZxYvT5rN2bPqR8sT');
